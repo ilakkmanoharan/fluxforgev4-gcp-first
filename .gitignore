@@ -1,0 +1,31 @@
+# Node
+/node_modules
+/.next
+/dist
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+env/
+venv/
+.Python
+*.pyc
+*.pyo
+.env
+*.egg-info
+*.egg
+
+# Docker
+docker-compose.override.yml
+*.log
+
+# Misc
+.DS_Store
+.vscode/
+.idea/
+coverage/
